@@ -1,6 +1,6 @@
 {
-  "name": "brainwave",
-  "version": "0.1.0",
+  "name": "Booya! Ai",
+  "version": "1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
