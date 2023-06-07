@@ -10,7 +10,7 @@ import Pricing from "./Pricing";
 import Testimonials from "./Testimonials";
 import Roadmap from "./Roadmap";
 import Services from "@/components/Services";
-import Join from "@/components/Join";
+//import Join from "@/components/Join";
 
 const HomePage = () => {
     return (
