@@ -51,7 +51,7 @@ const Collaboration = ({}: CollaborationProps) => {
                                             src="/images/brainwave-symbol.svg"
                                             width={48}
                                             height={48}
-                                            alt="Booya! Ai"
+                                            alt="Brainwave"
                                         />
                                     </div>
                                 </div>

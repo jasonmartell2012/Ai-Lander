@@ -29,8 +29,8 @@ const Pricing = ({}: PricingProps) => {
                     </div>
                 </div>
                 <Heading
-                    tag="Get started with Booya! Ai"
-                    title="Simple Pricing or Custom Coded"
+                    tag="Get started with Brainwave"
+                    title="Pay once, use forever"
                 />
                 <div className="relative">
                     <PricingList />
