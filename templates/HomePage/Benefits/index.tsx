@@ -68,7 +68,7 @@ const Benefits = ({}: BenefitsProps) => {
                                                 alt={item.title}
                                             />
                                             <div className="ml-auto font-code text-xs font-bold text-n-1 uppercase tracking-wider">
-                                                Explore more
+                                                Try IT Now
                                             </div>
                                             <svg
                                                 className="ml-5 fill-n-1"
