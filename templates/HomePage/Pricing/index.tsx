@@ -30,7 +30,7 @@ const Pricing = ({}: PricingProps) => {
                 </div>
                 <Heading
                     tag="Get started with Booya! Ai"
-                    title="Simple Pricing or Custom Coded"
+                    title="Easy Options: License or Buy"
                 />
                 <div className="relative">
                     <PricingList />
@@ -53,14 +53,14 @@ const Pricing = ({}: PricingProps) => {
                         />
                     </div>
                 </div>
-                <div className="flex justify-center mt-8 md:mt-15 xl:mt-20">
+                {/* <div className="flex justify-center mt-8 md:mt-15 xl:mt-20">
                     <Link
                         className="text-xs font-code font-bold tracking-wider uppercase border-b border-n-1 transition-colors hover:border-n-1/0"
                         href="/pricing"
                     >
                         See the full details
                     </Link>
-                </div>
+                </div> */}
             </div>
         </Section>
     );

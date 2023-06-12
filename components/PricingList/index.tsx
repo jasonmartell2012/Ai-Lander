@@ -89,7 +89,7 @@ const PricingList = ({ monthly = true }: PricingListProps) => {
                                 }
                                 white={!!item.price}
                             >
-                                {item.price ? "Get started" : "Contact us"}
+                                {item.price ? "Buy Now" : "Contact us"}
                             </Button>
                             <ul>
                                 {item.features.map((feature, index) => (

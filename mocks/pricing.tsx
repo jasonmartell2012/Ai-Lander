@@ -1,24 +1,26 @@
 export const pricing = [
     {
         id: "0",
-        title: "Monthly Plan",
-        description: "AI chatbot, personalized recommendations",
-        price: "$99.00",
+        title: "Yearly License",
+        description: "Cloud Hosting, Customized Ai, Real-Time Voice Ai, Embed Anywhere",
+        price: "1,200",
         features: [
-            "An AI chatbot that can understand your queries",
-            "Personalized recommendations based on your preferences",
-            "Ability to explore the app and its features without any cost",
+            "Lighting Fast Cloud Hosting",
+            "Customized Ai Personality",
+            "Custom Voice Enabled Ai",
+            "Embed Your Ai into Any Website"
         ],
     },
     {
         id: "2",
-        title: "Enterprise",
-        description: "Custom AI chatbot, advanced analytics, dedicated account",
-        price: null,
+        title: "Lifetime License",
+        description: "Full Code Access + Full Features of Yearly License",
+        price: "5,000",
         features: [
-            "An AI chatbot that can understand your queries",
-            "Personalized recommendations based on your preferences",
-            "Ability to explore the app and its features without any cost",
+            "Lighting Fast Cloud Hosting",
+            "Customized Ai Personality",
+            "Custom Voice Enabled Ai",
+            "Embed Your Ai into Any Website"
         ],
     },
 ];
