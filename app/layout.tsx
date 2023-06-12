@@ -25,7 +25,7 @@ const grotesk = Space_Grotesk({
 });
 
 export const metadata = {
-    title: "Brainwave - AI Landing Page Kit",
+    title: "Booya - AI",
     description:
         "Beautiful AI Landing Page UI Kit for your next website projects",
     icons: {

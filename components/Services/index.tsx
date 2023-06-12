@@ -11,8 +11,8 @@ const Services = ({ containerClassName }: ServicesProps) => (
     <Section>
         <div className={`container ${containerClassName || ""}`}>
             <Heading
-                title="Generative AI made for creators."
-                text="Brainwave unlocks the potential of AI-powered applications"
+                title="Ai Image Generator Included"
+                text="Booya! Ai unlocks the potential of AI-powered applications"
             />
             <div className="relative">
                 <div className="relative z-1 flex items-center h-[38.75rem] mb-5 p-8 border border-n-1/10 rounded-3xl overflow-hidden lg:h-[38.75rem] lg:p-20 xl:h-[45.75rem]">
@@ -26,16 +26,15 @@ const Services = ({ containerClassName }: ServicesProps) => (
                         />
                     </div>
                     <div className="relative z-1 max-w-[17rem] ml-auto">
-                        <h4 className="h4 mb-4">Smartest AI</h4>
+                        <h4 className="h4 mb-4">Ai Generate Realistic Images</h4>
                         <p className="bpdy-2 mb-[3.125rem] text-n-3">
-                            Brainwave unlocks the potential of AI-powered
-                            applications
+                            Booya! Ai using openAi Dalle-2 framework to create stunning images from natural language prompts.
                         </p>
                         <ul className="body-2">
                             {[
-                                "Photo generating",
-                                "Photo enhance",
-                                "Seamless Integration",
+                                "Ai Photo Generating",
+                                "Ai Photo Enhance",
+                                "Ai Art Generating",
                             ].map((item, index) => (
                                 <li
                                     className="flex items-start py-4 border-t border-n-6"
@@ -54,7 +53,7 @@ const Services = ({ containerClassName }: ServicesProps) => (
                     </div>
                     <Generating className="absolute left-4 right-4 bottom-4 border border-n-1/10 lg:left-1/2 lg-right-auto lg:bottom-8 lg:-translate-x-1/2" />
                 </div>
-                <div className="relative z-1 grid gap-5 lg:grid-cols-2">
+                {/* <div className="relative z-1 grid gap-5 lg:grid-cols-2">
                     <div className="relative min-h-[38.75rem] border border-n-1/10 rounded-3xl overflow-hidden">
                         <div className="absolute inset-0">
                             <Image
@@ -177,7 +176,7 @@ const Services = ({ containerClassName }: ServicesProps) => (
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
                 <div className="absolute top-0 -left-[10rem] w-[56.625rem] h-[56.625rem] opacity-50 mix-blend-color-dodge pointer-events-none">
                     <Image
                         className="absolute top-1/2 left-1/2 w-[79.5625rem] max-w-[79.5625rem] h-[88.5625rem] -translate-x-1/2 -translate-y-1/2"

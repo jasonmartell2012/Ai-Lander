@@ -28,7 +28,7 @@ const Hero = ({}: HeroProps) => {
             <div className="container relative" ref={parallaxRef}>
                 <div className="relative z-1 max-w-[62rem] mx-auto mb-[3.875rem] text-center md:mb-20 lg:mb-[6.25rem]">
                     <h1 className="h1 mb-6">
-                        Explore the Possibilities of&nbsp;AI&nbsp;Chatting with{" "}
+                        Easily launch your own Ai powered app with{" "}
                         <span className="inline-block relative">
                             Brainwave
                             <Image
@@ -41,11 +41,10 @@ const Hero = ({}: HeroProps) => {
                         </span>
                     </h1>
                     <p className="body-1 max-w-3xl mx-auto mb-6 text-n-2 lg:mb-8">
-                        Unleash the power of AI within Brainwave. Upgrade your
-                        productivity with Brainwave, the open AI chat app.
+                        Unleash the power of AI within Booya! Ai. Upgrade your productivity withBooya! Ai, the chatGPT 4.0 Ai powered app.
                     </p>
                     <Button href="/pricing" white>
-                        Get started
+                        Buy Now
                     </Button>
                 </div>
                 <div className="relative max-w-[23.25rem] mx-auto md:max-w-5xl xl:mb-24">
@@ -84,7 +83,7 @@ const Hero = ({}: HeroProps) => {
                             <ScrollParallax isAbsolutelyPositioned>
                                 <Notification
                                     className="hidden absolute -right-[5.5rem] bottom-[11.25rem] w-[18.375rem] xl:flex"
-                                    title="Code generation"
+                                    title="Wrote some html code"
                                 />
                             </ScrollParallax>
                         </div>

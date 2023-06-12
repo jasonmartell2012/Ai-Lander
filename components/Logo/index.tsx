@@ -8,11 +8,11 @@ type LogoProps = {
 const Logo = ({ className }: LogoProps) => (
     <Link className={`block w-[11.875rem] ${className || ""}`} href="/">
         <Image
-            src="/images/brainwave.svg"
+            src="/images/logo.png"
             width={190}
             height={40}
             priority={true}
-            alt="Brainwave"
+            alt="Booya"
         />
     </Link>
 );

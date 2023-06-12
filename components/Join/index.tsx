@@ -12,7 +12,7 @@ const Join = ({}: JoinProps) => (
                     <h1 className="h1 mb-6">
                         Be part of the future of{" "}
                         <span className="inline-block relative">
-                            Brainwave
+                            Booya.ai
                             <Image
                                 className="absolute top-full left-0 w-full"
                                 src="/images/curve.png"
@@ -23,11 +23,11 @@ const Join = ({}: JoinProps) => (
                         </span>
                     </h1>
                     <p className="body-1 mb-8 text-n-4">
-                        Unleash the power of AI within Brainwave. Upgrade your
-                        productivity with Brainwave, the open AI chat app.
+                        Unleash the power of Ai with Booya.ai. 
+                        Upgrade your productivity with Booya! Ai now using openAI chatGPT 4.0 + voice enabled Ai.
                     </p>
                     <Button href="/pricing" white>
-                        Get started
+                        BUY NOW
                     </Button>
                 </div>
                 <div className="absolute top-1/2 left-1/2 w-[46.5rem] h-[46.5rem] border border-n-2/5 rounded-full -translate-x-1/2 -translate-y-1/2 pointer-events-none">

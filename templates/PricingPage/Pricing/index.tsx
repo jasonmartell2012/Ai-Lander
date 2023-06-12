@@ -17,7 +17,7 @@ const Pricing = ({}: PricingProps) => {
                     titleLarge="Pay once, use forever"
                     textLarge="Get started with Brainwave - AI chat app today and experience the power of AI in your conversations!"
                 />
-                <div className="w-[19rem] mx-auto mb-10 p-0.25 bg-gradient-to-b from-[#D77DEE]/90 to-n-1/15 rounded-xl">
+                {/* <div className="w-[19rem] mx-auto mb-10 p-0.25 bg-gradient-to-b from-[#D77DEE]/90 to-n-1/15 rounded-xl">
                     <div className="flex p-[0.1875rem] bg-n-8 rounded-[0.6875rem]">
                         <button
                             className={`button flex-1 h-10 rounded-lg transition-colors ${
@@ -39,8 +39,8 @@ const Pricing = ({}: PricingProps) => {
                             </span>
                         </button>
                     </div>
-                </div>
-                <PricingList monthly={monthly} />
+                </div> */}
+                <PricingList monthly={!monthly} />
                 <Logos className="hidden mt-20 lg:block" />
             </div>
         </Section>
