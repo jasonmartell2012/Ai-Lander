@@ -28,9 +28,9 @@ const Hero = ({}: HeroProps) => {
             <div className="container relative" ref={parallaxRef}>
                 <div className="relative z-1 max-w-[62rem] mx-auto mb-[3.875rem] text-center md:mb-20 lg:mb-[6.25rem]">
                     <h1 className="h1 mb-6">
-                        Easily launch your own Ai powered app with{" "}
+                        Launch your own Ai powered app with{" "}
                         <span className="inline-block relative">
-                            Brainwave
+                            Booya! Ai
                             <Image
                                 className="absolute top-full left-0 w-full xl:-mt-2"
                                 src="/images/curve.png"
@@ -41,7 +41,7 @@ const Hero = ({}: HeroProps) => {
                         </span>
                     </h1>
                     <p className="body-1 max-w-3xl mx-auto mb-6 text-n-2 lg:mb-8">
-                        Unleash the power of AI within Booya! Ai. Upgrade your productivity withBooya! Ai, the chatGPT 4.0 Ai powered app.
+                        Booya! Ai app provides the simplest and most convenient solution for launching your own chatGPT-powered AI chat application. 
                     </p>
                     <Button href="/pricing" white>
                         Buy Now
