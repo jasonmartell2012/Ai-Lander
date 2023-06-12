@@ -30,7 +30,7 @@ const Hero = ({}: HeroProps) => {
                     <h1 className="h1 mb-6">
                         Easily launch your own Ai powered app with{" "}
                         <span className="inline-block relative">
-                            Booya! Ai
+                            Brainwave
                             <Image
                                 className="absolute top-full left-0 w-full xl:-mt-2"
                                 src="/images/curve.png"

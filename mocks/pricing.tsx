@@ -12,7 +12,7 @@ export const pricing = [
         ],
     },
     {
-        id: "2",
+        id: "1",
         title: "Lifetime License",
         description: "Full Code Access + Full Features of Yearly License",
         price: "5,000",

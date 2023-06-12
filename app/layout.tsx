@@ -27,7 +27,7 @@ const grotesk = Space_Grotesk({
 export const metadata = {
     title: "Booya - AI",
     description:
-        "Launch your own chatGPT 4.0 app today!",
+        "Beautiful AI Landing Page UI Kit for your next website projects",
     icons: {
         icon: "/favicon.ico",
     },
@@ -42,15 +42,15 @@ export default function RootLayout({
         <html lang="en">
             <head>
                 <meta
-                    content="Launch your own chatGPT 4.0 app today!"
-                    name="Booya! Ai - Launch your Ai App"
+                    content="Beautiful AI Landing Page UI Kit for your next website projects"
+                    name="Brainwave - AI Landing Page Kit"
                 />
                 <meta
-                    content="Booya! Ai - Launch your Ai App"
+                    content="Brainwave - AI Landing Page Kit"
                     property="og:title"
                 />
                 <meta
-                    content="Launch your own chatGPT 4.0 app today!"
+                    content="Beautiful AI Landing Page UI Kit for your next website projects"
                     property="og:description"
                 />
                 <meta
@@ -63,14 +63,14 @@ export default function RootLayout({
                 />
                 <meta
                     property="og:site_name"
-                    content="Booya! Ai - Launch your Ai App"
+                    content="Brainwave - AI Landing Page Kit"
                 />
                 <meta
-                    content="Booya! Ai - Launch your Ai App"
+                    content="Brainwave - AI Landing Page Kit"
                     property="twitter:title"
                 />
                 <meta
-                    content="Launch your own chatGPT 4.0 app today!"
+                    content="Beautiful AI Landing Page UI Kit for your next website projects"
                     property="twitter:description"
                 />
                 <meta
