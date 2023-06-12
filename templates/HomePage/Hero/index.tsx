@@ -83,7 +83,7 @@ const Hero = ({}: HeroProps) => {
                             <ScrollParallax isAbsolutelyPositioned>
                                 <Notification
                                     className="hidden absolute -right-[5.5rem] bottom-[11.25rem] w-[18.375rem] xl:flex"
-                                    title="Wrote some html code"
+                                    title="generated image"
                                 />
                             </ScrollParallax>
                         </div>
