@@ -3,6 +3,7 @@ import Heading from "@/components/Heading";
 import PricingList from "@/components/PricingList";
 import { useState } from "react";
 import Logos from "@/components/Logos";
+import Image from "@/components/Image";
 
 type PricingProps = {};
 
@@ -12,10 +13,29 @@ const Pricing = ({}: PricingProps) => {
     return (
         <Section className="overflow-hidden">
             <div className="container relative z-2 md:pt-10 lg:pt-16 xl:pt-20">
+                <div className="hidden relative justify-center mb-[6.5rem] lg:flex">
+                    <Image
+                        className="relative z-1"
+                        src="/images/figures/4-small.png"
+                        width={255}
+                        height={255}
+                        alt="Sphere"
+                    />
+                    <div className="absolute top-1/2 left-1/2 w-[59.5rem] -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+                        <Image
+                            className="w-full"
+                            src="/images/pricing/stars.svg"
+                            width={952}
+                            height={396}
+                            alt="Stars"
+                        />
+                    </div>
+                </div>
+
                 <Heading
                     textAlignClassName="text-center"
-                    titleLarge="Pay once, use forever"
-                    textLarge="Get started with Brainwave - AI chat app today and experience the power of AI in your conversations!"
+                    titleLarge="Easy Options: License or Buy"
+                    textLarge=""
                 />
                 {/* <div className="w-[19rem] mx-auto mb-10 p-0.25 bg-gradient-to-b from-[#D77DEE]/90 to-n-1/15 rounded-xl">
                     <div className="flex p-[0.1875rem] bg-n-8 rounded-[0.6875rem]">
@@ -41,7 +61,7 @@ const Pricing = ({}: PricingProps) => {
                     </div>
                 </div> */}
                 <PricingList monthly={!monthly} />
-                <Logos className="hidden mt-20 lg:block" />
+                {/* <Logos className="hidden mt-20 lg:block" /> */}
             </div>
         </Section>
     );

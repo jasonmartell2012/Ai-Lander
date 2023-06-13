@@ -66,7 +66,7 @@ const PricingList = ({ monthly = true }: PricingListProps) => {
                                 {item.price && (
                                     <>
                                         <div className="h3">$</div>
-                                        <div className="text-[5.5rem] leading-none font-bold">
+                                        <div className="leading-none font-bold text-7xl">
                                             {monthly
                                                 ? item.price
                                                 : item.price !== "0"
