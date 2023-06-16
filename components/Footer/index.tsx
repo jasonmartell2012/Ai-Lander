@@ -20,7 +20,7 @@ const Footer = ({}: FooterProps) => {
             <div className="flex items-center justify-center h-[6.5rem] mb-6 border-b border-n-6 lg:justify-start">
                 <Logo className="xl:mr-8" />
                 <nav className="hidden lg:flex lg:static lg:mx-auto">
-                    {navigation.slice(0, -2).map((item) => (
+                    {navigation.map((item) => (
                         <Link
                             className={`px-12 py-8 font-code text-xs font-semibold leading-5 uppercase text-n-1/50 transition-colors hover:text-n-1`}
                             href={item.url}
