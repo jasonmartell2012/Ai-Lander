@@ -33,3 +33,11 @@ body {
         @apply md:grid-cols-3 md:gap-x-10 md:gap-y-[4.5rem] xl:gap-y-[6rem];
     }
 }
+
+.w-\[calc\(100\%-2\.625rem\)\] {
+    width: calc(100% - 2.4rem);
+}
+
+.left-\[1\.3125rem\] {
+    left: 1.25rem;
+}
