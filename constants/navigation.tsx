@@ -19,4 +19,16 @@ export const navigation = [
         title: "About Us",
         url: "#",
     },
+    /*{
+        id: "4",
+        title: "New account",
+        url: "/login?new=true",
+        onlyMobile: true,
+    },
+    {
+        id: "5",
+        title: "Sign in",
+        url: "/login",
+        onlyMobile: true,
+    },*/
 ];
