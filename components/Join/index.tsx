@@ -23,8 +23,8 @@ const Join = ({}: JoinProps) => (
                         </span>
                     </h1>
                     <p className="body-1 mb-8 text-n-4">
-                        Unleash the power of Ai with Booya.ai. 
-                        Upgrade your productivity with Booya! Ai now using openAI chatGPT 4.0 + voice enabled Ai.
+                        Booya! Ai&apos;s commitment to excellence, ethical practices, and user-centric design sets us apart, delivering exceptional 
+                        AI experiences that enhance productivity, streamline processes, and transform the way we engage with technology.
                     </p>
                     <Button href="/pricing" white>
                         BUY NOW

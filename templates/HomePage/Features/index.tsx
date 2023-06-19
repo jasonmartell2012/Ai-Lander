@@ -40,7 +40,7 @@ const Features = ({}: FeaturesProps) => {
                                         <p className="body-2 mb-10 text-n-3">
                                             {item.text}
                                         </p>
-                                        <Button>See how it work</Button>
+                                        <Button href="/features">See how it work</Button>
                                     </div>
                                     <Arrows
                                         className="my-10 lg:hidden"
