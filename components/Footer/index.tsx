@@ -13,11 +13,11 @@ const Footer = ({}: FooterProps) => {
    const searchParams = useSearchParams();
     return (
         <Section
-            className="pt-11 pb-6 px-5 lg:pt-[3.5rem] lg:px-7.5 lg:pb-12 xl:px-10"
+            className="px-5 lg:pt-[3.5rem] lg:px-7.5 lg:pb-12 xl:px-10"
             crosses
             customPaddings
         >
-            <div className="flex items-center justify-center h-[6.5rem] mb-6 border-b border-n-6 lg:justify-start">
+            <div className="md:flex items-center justify-center h-[6.5rem] mb-6 border-b border-n-6 lg:justify-start hidden">
                 <Logo className="xl:mr-8" />
                 <nav className="hidden lg:flex lg:static lg:mx-auto">
                     {navigation.map((item) => (
@@ -30,23 +30,23 @@ const Footer = ({}: FooterProps) => {
                         </Link>
                     ))}
                 </nav>
-                <Link
+                {/* <Link
                     className={`button hidden mr-8 text-n-1/50 transition-colors hover:text-n-1 lg:block ${
                         searchParams.has("new") ? "lg:text-n-1" : ""
                     }`}
                     href="/login?new=true"
                 >
                     New account
-                </Link>
-                <Button className="hidden lg:flex" href="/login">
-                    Sign in
+                </Link> */}
+                <Button className="hidden lg:flex" href="/pricing">
+                    Buy NOW
                 </Button>
             </div>
             <div className="lg:flex lg:items-center lg:justify-between">
                 <div className="hidden caption text-n-4 lg:block">
-                    © {new Date().getFullYear()} UI8
+                    Booya! Ai © {new Date().getFullYear()}
                 </div>
-                <div className="flex justify-center -mx-4">
+                <div className="flex justify-center mb-5 md:mb-0 -mx-4">
                     {socials.map((item) => (
                         <a
                             className="flex items-center justify-center w-10 h-10 mx-4 bg-n-7 rounded-full transition-colors hover:bg-n-6"
