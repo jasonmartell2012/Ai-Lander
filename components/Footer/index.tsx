@@ -13,7 +13,7 @@ const Footer = ({}: FooterProps) => {
    const searchParams = useSearchParams();
     return (
         <Section
-            className="px-5 lg:pt-[3.5rem] lg:px-7.5 lg:pb-12 xl:px-10"
+            className="pt-11 pb-6 px-5 lg:pt-[3.5rem] lg:px-7.5 lg:pb-12 xl:px-10"
             crosses
             customPaddings
         >
