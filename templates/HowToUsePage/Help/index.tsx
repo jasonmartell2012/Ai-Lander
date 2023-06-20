@@ -1,6 +1,5 @@
 import Section from "@/components/Section";
 import Image from "@/components/Image";
-import Button from "@/components/Button";
 
 type HelpProps = {};
 

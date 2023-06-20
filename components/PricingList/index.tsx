@@ -85,7 +85,7 @@ const PricingList = ({ monthly = true }: PricingListProps) => {
                                 href={
                                     item.price
                                         ? "/pricing"
-                                        : "mailto:info@ui8.net"
+                                        : "mailto:info@booya.ai"
                                 }
                                 white={!!item.price}
                             >

@@ -27,7 +27,7 @@ const HowToUse = ({}: HowToUseProps) => {
                         <h3 className="h3 mb-16 pb-8 border-b border-n-1/15">
                             List of Features
                         </h3>
-                        <div className="relative mb-16">
+                        <div className="relative mb-10">
                             <div className="flex items-start mb-10">
                                 <h4 className="h4 mr-auto">ChatGPT 4.0 Powered Ai</h4>
                                 <Tagline className="ml-4 mt-4">01</Tagline>
@@ -56,7 +56,7 @@ const HowToUse = ({}: HowToUseProps) => {
                                 className="absolute -top-32 left-0 w-full h-0.25"
                             ></div>
                         </div>
-                        <div className="relative mb-16">
+                        <div className="relative mb-10">
                             <div className="flex items-start mb-10">
                                 <h4 className="h4 mr-auto">
                                     Voice Enabled Ai
@@ -83,7 +83,7 @@ const HowToUse = ({}: HowToUseProps) => {
                                 className="absolute -top-32 left-0 w-full h-0.25"
                             ></div>
                         </div>
-                        <div className="relative mb-16">
+                        <div className="relative mb-10">
                             <div className="flex items-start mb-10">
                                 <h4 className="h4 mr-auto">
                                     Smart Ai Input Field
@@ -110,7 +110,7 @@ const HowToUse = ({}: HowToUseProps) => {
                                 className="absolute -top-32 left-0 w-full h-0.25"
                             ></div>
                         </div>
-                        <div className="relative mb-16">
+                        <div className="relative mb-10">
                             <div className="flex items-start mb-10">
                                 <h4 className="h4 mr-auto">
                                     Light & Dark Mode
@@ -137,7 +137,7 @@ const HowToUse = ({}: HowToUseProps) => {
                                 className="absolute -top-32 left-0 w-full h-0.25"
                             ></div>
                         </div>
-                        <div className="relative mb-16">
+                        <div className="relative mb-10">
                             <div className="flex items-start mb-10">
                                 <h4 className="h4 mr-auto">
                                     Embed Anywhere
