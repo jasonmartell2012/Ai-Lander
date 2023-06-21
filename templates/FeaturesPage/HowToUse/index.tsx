@@ -17,6 +17,15 @@ const HowToUse = ({}: HowToUseProps) => {
     return (
         <Section>
             <div className="container md:py-10 lg:pt-16 xl:pt-20">
+                <div className="flex relative justify-center mb-[3.5rem] lg:flex">
+                    <Image
+                        className="relative z-1"
+                        src="/images/figures/1.png"
+                        width={255}
+                        height={255}
+                        alt="Sphere"
+                    />
+                </div>
                 <Heading
                     textAlignClassName="text-center"
                     titleLarge="Booya! Ai Features"

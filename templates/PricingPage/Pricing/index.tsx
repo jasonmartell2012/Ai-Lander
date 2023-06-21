@@ -2,7 +2,7 @@ import Section from "@/components/Section";
 import Heading from "@/components/Heading";
 import PricingList from "@/components/PricingList";
 import { useState } from "react";
-import Logos from "@/components/Logos";
+//import Logos from "@/components/Logos";
 import Image from "@/components/Image";
 
 type PricingProps = {};
@@ -13,7 +13,7 @@ const Pricing = ({}: PricingProps) => {
     return (
         <Section className="overflow-hidden">
             <div className="container relative z-2 md:pt-10 lg:pt-16 xl:pt-20">
-                <div className="hidden relative justify-center mb-[6.5rem] lg:flex">
+                <div className="flex relative justify-center mb-[3.5rem] lg:flex">
                     <Image
                         className="relative z-1"
                         src="/images/figures/4-small.png"
