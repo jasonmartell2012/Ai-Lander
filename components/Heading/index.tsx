@@ -24,7 +24,7 @@ const Heading = ({
     children,
 }: HeadingProps) => (
     <div
-        className={`max-w-[50rem] mx-auto mb-12 ${
+        className={`max-w-[50rem] mx-auto mb-8 ${
             textAlignClassName || "md:text-center"
         } lg:mb-20 ${className || ""}`}
     >

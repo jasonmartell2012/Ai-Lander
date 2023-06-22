@@ -5,7 +5,7 @@ type HelpProps = {};
 
 const Help = ({}: HelpProps) => (
     <Section crosses>
-        <div className="container pt-10 pb-10 lg:grid lg:grid-cols-2 lg:gap-20 lg:items-center lg:p-0">
+        <div className="container pt-5 pb-2 lg:grid lg:grid-cols-2 lg:gap-20 lg:items-center lg:p-0">
             <div className="hidden lg:block">
                 <div>
                     <Image
